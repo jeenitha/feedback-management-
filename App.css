@@ -1,0 +1,119 @@
+/* Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* App Container */
+.App {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+  flex: 1;
+}
+
+/* Title */
+.App h1 {
+  color: #fff;
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Feedback Form */
+.feedback-form {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  margin: 20px auto;
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.feedback-form:hover {
+  transform: translateY(-3px);
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 1.1rem;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+  border-color: #667eea;
+}
+
+/* Submit Button */
+.feedback-form button {
+  padding: 14px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease-in-out;
+}
+
+.feedback-form button:hover {
+  background: linear-gradient(90deg, #764ba2, #667eea);
+  transform: scale(1.05);
+}
+
+/* Feedback List */
+.feedback-list {
+  margin-top: 50px;
+}
+
+.feedback-list h2 {
+  color: #fff;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Feedback Item */
+.feedback-item {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+  margin: 18px auto;
+  max-width: 600px;
+  text-align: left;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.feedback-item:hover {
+  transform: translateY(-5px);
+}
+
+.feedback-item h4 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #667eea;
+}
+
+.feedback-item p {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: #444;
+}
